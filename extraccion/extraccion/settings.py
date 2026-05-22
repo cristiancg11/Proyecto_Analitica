@@ -59,6 +59,7 @@ DOWNLOAD_DELAY = 1
 # Configure item pipelines
 # See https://docs.scrapy.org/en/latest/topics/item-pipeline.html
 ITEM_PIPELINES = {
+    "extraccion.pipelines.DownloadCsvPipeline": 200,
     "extraccion.pipelines.MultiCsvByDatasetPipeline": 300,
 }
 
